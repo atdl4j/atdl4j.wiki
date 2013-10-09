@@ -17,3 +17,7 @@ These files provide boilerplate FIXatdl strategies which can be used for testing
 #### Dependency Libraries
 
 * [atdl4j Dependency Library Bundle](http://atdl4j.org/lib/atdl4j_deps_20100911.zip)
+
+#### Links
+
+* [atdl4net](http://atdl4net.org) a C# FIXatdl implementation
