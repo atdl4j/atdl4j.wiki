@@ -1,1 +1,0 @@
-"see post on the adl4j parser project":http://wiki.github.com/tuler/atdl4j-parser/congratulations-your-fixatdl-v1-1-compliant-open-source-parser-and-ui-renderer
