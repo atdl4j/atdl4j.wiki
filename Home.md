@@ -14,9 +14,10 @@
 These files provide boilerplate FIXatdl strategies which can be used for testing atdl4j
 * [Example FIXatdl Templates](http://atdl4j.org/docs/FIXatdl_Example_Templates_20100820.zip)
 
-#### Dependency Libraries
+#### Dependency Management
 
-* [atdl4j Dependency Library Bundle](http://atdl4j.org/lib/atdl4j_deps_20100911.zip)
+* atdl4j uses [Apache Maven](http://maven.apache.org/) to manage dependencies.
+* Please note the project uses the [standard Maven directory layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 
 #### External Links
 
