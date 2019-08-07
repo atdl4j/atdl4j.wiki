@@ -21,4 +21,8 @@ These files provide boilerplate FIXatdl strategies which can be used for testing
 
 #### External Links
 
-* [atdl4net](http://atdl4net.org) - a C# FIXatdl implementation
+* [FIXatdl.net](https://github.com/cmannix/FIXAtdl.net) - a C# FIXatdl implementation
+* [Working Group](https://www.fixtrading.org/groups/algowg/) - the official FIXatdl working group
+* [FIXatdl standards](https://www.fixtrading.org/standards/fixatdl/) - the official FIXatdl (algorithmic trading definition language) standards
+
+
