@@ -2,7 +2,7 @@
 
 #### atdl4j Documentation
 
-* [atdl4j Design Overview](http://atdl4j.org/docs/atdl4j_Design_Overview_Atwell_20101129.pptx)
+* [atdl4j Design Overview](https://www.fixtrading.org/packages/fixatdl-revolutionising-the-algorithmic-trading-deployment-process/)
 
 #### FIXatdl Overview
 
@@ -21,10 +21,9 @@ These files provide boilerplate FIXatdl strategies which can be used for testing
 
 #### External Links
 
-* [FIXatdl.net](https://github.com/cmannix/FIXAtdl.net) - a C# FIXatdl implementation
 * [FIXatdl Working Group](https://www.fixtrading.org/groups/algowg/) - the official FIX trading community working group for FIXatdl
 * [FIXatdl Standards](https://www.fixtrading.org/standards/fixatdl/) - the official FIX algorithmic trading definition language standards
 * [FIX Repository](https://github.com/FIXTradingCommunity) - the official FIX trading community repository
-
-
+* [FIXatdl.net](https://github.com/cmannix/FIXAtdl.net) - a C# FIXatdl implementation
+* [RA FIXatdl Editor](https://rapidaddition.com/ra-fixatdl-and-repository-editor/) - a complimentary FIXatdl viewer from rapid addition
 
