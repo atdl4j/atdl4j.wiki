@@ -12,7 +12,7 @@
 #### Example FIXatdl Templates
 
 These files provide boilerplate FIXatdl strategies which can be used for testing atdl4j
-* [Example FIXatdl Templates](http://atdl4j.org/docs/FIXatdl_Example_Templates_20100820.zip)
+* [Example FIXatdl Templates](https://www.fixtrading.org/packages/fixatdl-1-1-overview/)
 
 #### Dependency Management
 
