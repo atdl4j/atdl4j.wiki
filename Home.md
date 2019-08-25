@@ -6,8 +6,8 @@
 
 #### FIXatdl Overview
 
-* [Implementing FIXatdl](http://atdl4j.org/docs/Implementing_FIXatdl_Atwell_FPL_Americas_20101021.pptx)
-* [FIXatdl: What are the Benefits?](http://atdl4j.org/docs/FIXatdl_Atwell_Shields_20101006.pptx)
+* [Implementing FIXatdl](https://www.fixtrading.org/packages/implementing-fixatdl-technical/)
+* [FIXatdl: What are the Benefits?](https://www.fixtrading.org/packages/fixatdl-what-are-the-benefits-english-and-japanese/)
 
 #### Example FIXatdl Templates
 
