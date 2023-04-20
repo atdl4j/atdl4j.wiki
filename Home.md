@@ -2,7 +2,7 @@
 
 #### atdl4j Documentation
 
-* [atdl4j Design Overview](https://www.fixtrading.org/packages/fixatdl-revolutionising-the-algorithmic-trading-deployment-process/)
+* [atdl4j Design Overview](https://github.com/atdl4j/atdl4j/blob/v4.0.1/docs/atdl4j%20Design%20Overview.pdf)
 
 #### FIXatdl Overview
 
