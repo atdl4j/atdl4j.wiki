@@ -27,5 +27,3 @@ These files provide boilerplate FIXatdl strategies which can be used for testing
 * [FIX XML Diff Merge Tool](https://github.com/FIXTradingCommunity/xml-diff-merge/) - the utilities find the difference between two XML files and support merging a baseline with a difference file.
 * [FIX Repository](https://github.com/FIXTradingCommunity) - the official FIX trading community repository
 * [FIXatdl.net](https://github.com/cmannix/FIXAtdl.net) - a .NET FIXatdl implementation
-* [RA FIXatdl Editor](https://rapidaddition.com/ra-fixatdl-and-repository-editor/) - a complimentary FIXatdl viewer from rapid addition
-
